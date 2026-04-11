@@ -63,5 +63,9 @@ describe('AppService', () => {
       expect(service.slugify(null as any)).toBe('');
       expect(service.slugify(123 as any)).toBe('');
     });
+
+    it('should support custom separator', () => {
+      expect(service.slugify('Hello World', '_')).toBe('hello_world');
+    });
   });
 });

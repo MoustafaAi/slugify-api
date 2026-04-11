@@ -6,8 +6,11 @@ export class AppController {
   constructor(private readonly appService: AppService) {}
 
   @Post('slugify')
-  slugify(@Body('text') text: string): { slug: string } {
-    const slug = this.appService.slugify(text);
+  slugify(
+    @Body('text') text: string,
+    @Body('separator') separator?: string,
+  ): { slug: string } {
+    const slug = this.appService.slugify(text, separator);
     return { slug };
   }
 }
