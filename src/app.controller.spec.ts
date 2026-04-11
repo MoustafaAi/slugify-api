@@ -14,9 +14,9 @@ describe('AppController', () => {
     appController = app.get<AppController>(AppController);
   });
 
-  describe('root', () => {
-    it('should return "Hello World!"', () => {
-      expect(appController.getHello()).toBe('Hello World!');
+  describe('slugify', () => {
+    it('should return a slug object', () => {
+      expect(appController.slugify('Hello World')).toEqual({ slug: 'hello-world' });
     });
   });
 });
