@@ -60,8 +60,8 @@ describe('AppService', () => {
     });
 
     it('should return empty string for non-string input', () => {
-      expect(service.slugify(null as any)).toBe('');
-      expect(service.slugify(123 as any)).toBe('');
+      expect(service.slugify(null as unknown as string)).toBe('');
+      expect(service.slugify(123 as unknown as string)).toBe('');
     });
 
     it('should support custom separator', () => {

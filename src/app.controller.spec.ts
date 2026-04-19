@@ -16,7 +16,9 @@ describe('AppController', () => {
 
   describe('slugify', () => {
     it('should return a slug object', () => {
-      expect(appController.slugify('Hello World')).toEqual({ slug: 'hello-world' });
+      expect(appController.slugify('Hello World')).toEqual({
+        slug: 'hello-world',
+      });
     });
   });
 });
